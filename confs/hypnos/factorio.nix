@@ -45,7 +45,11 @@
     game-name = "A better world";
     description = "A game where we try to engineer a better world out of this one";
 
-    allowedPlayers = ["mayabeille" "Reliant_Gesture"];
+    allowedPlayers = [
+      "mayabeille" # me
+      "Reliant_Gesture" # nono
+      "Chacalitow" # helio
+    ];
     admins = ["mayabeille"];
   };
 }
