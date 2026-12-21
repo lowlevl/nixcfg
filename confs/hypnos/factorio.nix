@@ -27,8 +27,8 @@
       # NOTE: this can simply be migrated to `versions` in the next NixOS release
       versionsJson = pkgs.writers.writeJSON "versions.json" {
         x86_64-linux.headless.stable = rec {
-          version = "2.1.25";
-          sha256 = "sha256-eNovWqmengr3WG1r+CwEqukRZdUwNnINq7JuhVaI864=";
+          version = "2.1.28";
+          sha256 = "sha256-XyB0VZcMTPue7kDCWMCBIsdUSisfK8+dAruU2QHDPLs=";
 
           needsAuth = false;
           url = "https://factorio.com/get-download/${version}/headless/linux64";
